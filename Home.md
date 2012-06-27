@@ -23,6 +23,13 @@ You can then load the extension in your application start-up:
            ...
     }
 
+And add the following to your RegisterGlobalFilters() method in Gobal.asax.cs
+
+    public static void RegisterGlobalFilters(GlobalFilterCollection filters)
+        {
+            filters.Add(new MicroLiteSessionAttribute());
+        }
+
 The extension includes a controller `MicroLiteController` which defines an `ISession` proeprty called `Session`, since the base controller class already defines a `Session` property, this has been redirected to a property called `HttpSession`. Inherit your controllers from `MicroLiteController`.
 
     public class CustomerController : MicroLiteController
