@@ -1,3 +1,11 @@
+### 1.2.1
+Released: 25th July 2012
+
+**Changes**
+* Fixed Issue #2 - Allow specifying IsolationLevel in MicroLiteSessionAttribute. _If specified, the isolation level will be used when the transaction is started if AutoManageTransaction is set to true (see #5)._
+* Fixed Issue #4 - Update the exception messages thrown by the MicroLiteAttribute. _All exception messages have been improved along with the common reason for them occurring and how to resolve it._
+* Fixed Issue #5 - Add a property to MicroLiteAttribute to opt out of auto enlisting and committing transactions. _Added an AutoManageTransaction property to the attribute, defaults to true but if set to false it will not automatically begin and commit/roll-back a transaction. It will still ensure that an `ISession` is opened and set on the `controller.Session` property if set to false._
+
 ### 1.2.0
 Released: 14th July 2012
 
