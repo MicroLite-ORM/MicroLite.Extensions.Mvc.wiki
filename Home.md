@@ -45,3 +45,7 @@ or
     public class CustomerController : MicroLiteController
 
 The attribute will ensure that a new `ISession` is created and assigned to the `Session` property of the controller before a method is called. It will also begin a transaction. Once the method has completed, it will either commit the transaction or if an exception was thrown within the method, it will roll the transaction back.
+
+If you want to opt out of the auto transaction management, simply initialize the attribute and set the property to false.
+
+    [MicroLiteSession(AutoManageTransaction = false)]
