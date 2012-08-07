@@ -1,3 +1,12 @@
+### 1.2.2
+Released: 7th August 2012
+
+**Changes**
+* Fixed Issue #6 - If AutoManageTransaction is set to false, no session is opened for the controller.
+* Fixed Issue #7 - OnActionExecuted should still dispose of session even if AutoManageTransaction is false
+
+***
+
 ### 1.2.1
 Released: 25th July 2012
 
@@ -5,6 +14,8 @@ Released: 25th July 2012
 * Fixed Issue #2 - Allow specifying IsolationLevel in MicroLiteSessionAttribute. _If specified, the isolation level will be used when the transaction is started if AutoManageTransaction is set to true (see #5)._
 * Fixed Issue #4 - Update the exception messages thrown by the MicroLiteAttribute. _All exception messages have been improved along with the common reason for them occurring and how to resolve it._
 * Fixed Issue #5 - Add a property to MicroLiteAttribute to opt out of auto enlisting and committing transactions. _Added an AutoManageTransaction property to the attribute, defaults to true but if set to false it will not automatically begin and commit/roll-back a transaction. It will still ensure that an `ISession` is opened and set on the `controller.Session` property if set to false._
+
+***
 
 ### 1.2.0
 Released: 14th July 2012
