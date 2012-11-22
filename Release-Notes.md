@@ -3,10 +3,14 @@ Released: 22nd November 2012
 
 * Fixed typo in XML comment for ConfigureExtensions.WithMvc method.
 
+***
+
 ### 2.1.1
 Released: 11th November 2012
 
 * Built against MicroLite 2.1.0
+
+***
 
 ### 2.0.0
 Released: 18th September 2012
