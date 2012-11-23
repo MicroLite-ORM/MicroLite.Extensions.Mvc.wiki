@@ -1,7 +1,7 @@
 Welcome to the MicroLite.Extensions.Mvc wiki!
 
 ## _Ok, what is it?_
-MicroLite.Extensions.Mvc is an extension to the MicroLite ORM Framework which allows simple integration of MicroLite within an ASP.NET MVC 3 application.
+MicroLite.Extensions.Mvc is an extension to the MicroLite ORM Framework which allows simple integration of MicroLite within an ASP.NET MVC application.
 
 ## _Great! how do I use it?_
 In order to use the mvc extensions, you first need to install it via NuGet `Install-Package MicroLite.Extensions.Mvc`.
