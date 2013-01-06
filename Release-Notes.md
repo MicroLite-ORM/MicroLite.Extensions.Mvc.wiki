@@ -1,3 +1,10 @@
+### 3.0.0
+Released: 6th January 2013
+
+* Built against MicroLite 3.0.0
+
+***
+
 ### 2.1.2
 Released: 22nd November 2012
 
