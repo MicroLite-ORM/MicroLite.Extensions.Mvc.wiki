@@ -23,6 +23,8 @@ You can then load the extension in your application start-up:
            ...
     }
 
+As of version 3.1.0 of the extension, the `MicroLiteSessionAttribute` will be registered in the global filters by default. If you _do not_ want this to happen, use the overload `.WithMvc(registerGlobalFilter: false)`.
+
 The extension includes a controller `MicroLiteController` which defines an `ISession` proeprty called `Session`, since the base controller class already defines a `Session` property, this has been redirected to a property called `HttpSession`. Inherit your controllers from `MicroLiteController`.
 
     public class CustomerController : MicroLiteController
