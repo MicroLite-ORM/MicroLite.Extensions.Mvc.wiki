@@ -1,3 +1,11 @@
+### 3.1.0
+Released 21st May 2013
+
+* Built against MicroLite 3.1.1
+* [#12 - Simplify use of extension by registering action filter](https://github.com/TrevorPilley/MicroLite.Extensions.Mvc/issues/12)
+
+***
+
 ### 3.0.0
 Released: 6th January 2013
 
