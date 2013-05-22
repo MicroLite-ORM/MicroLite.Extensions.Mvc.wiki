@@ -1,3 +1,10 @@
+### 3.1.1
+Released 22nd May 2013
+
+* [#14 - Do not throw exception in OnActionExecuting if controller does not implement IHaveSession/IHaveReadOnlySession](https://github.com/TrevorPilley/MicroLite.Extensions.Mvc/issues/14)
+
+***
+
 ### 3.1.0
 Released 21st May 2013
 
