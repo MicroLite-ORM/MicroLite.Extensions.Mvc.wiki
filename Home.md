@@ -19,7 +19,7 @@ Load the extension in your application start-up:
            ...
     }
 
-_If you don't want to use the defaults, set the properties on WebApiConfigurationSettings explicitly_
+_If you don't want to use the defaults, set the properties on MvcConfigurationSettings explicitly_
 
     .WithMvc(new MvcConfigurationSettings { ... });
 
