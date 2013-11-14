@@ -1,4 +1,4 @@
-## 4.0.1
+### 4.0.1
 Released: 14th November 2013
 
 * Updated copyright notices
