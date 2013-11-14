@@ -29,6 +29,8 @@ The `MvcConfigurationSettings` class exposes properties which help define the be
 
 * RegisterGlobalMicroLiteSessionAttribute - indicates whether to register a `MicroLiteSessionAttribute` in the `GlobalFilters.Filters` is one is not already registered (defaults to true).
 
+## Controllers
+
 The extension includes 2 controllers, `MicroLiteController` and `MicroLiteReadOnlyController` which define an `ISession` or `IReadOnlySession` property called `Session`. Since the base MVC controller class already defines a `Session` property, this has been redirected to a property called `HttpSession`.
 
     public class CustomerController : MicroLiteController // This will provide an ISession
