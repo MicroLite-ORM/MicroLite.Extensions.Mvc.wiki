@@ -1,6 +1,8 @@
 MicroLite.Extensions.Mvc is an extension to the MicroLite ORM Framework which allows simple integration of MicroLite within an ASP.NET MVC application. It can be installed via NuGet `Install-Package MicroLite.Extensions.Mvc`.
 
-You can then load the extension in your application start-up:
+## Configuration
+
+Load the extension in your application start-up:
 
     protected void Application_Start()
     {
@@ -9,7 +11,7 @@ You can then load the extension in your application start-up:
         // Load extensions first
         Configure
            .Extensions() // If you are also using a logging extension, that should be loaded first.
-           .WithMvc();
+           .WithMvc(MvcConfigurationSettings.Default);
 
         // Then create the session factory...
         Configure
@@ -17,7 +19,15 @@ You can then load the extension in your application start-up:
            ...
     }
 
-When `.WithMvc()` is called to load the extension, a `MicroLiteSessionAttribute` will be created with all default values and added to `GlobalFilters.Filters`. This saves you having to apply it to each controller or action where you want an `ISession`/`IReadOnlySession` to be configured. If you _do not_ want this to happen, use the overload `.WithMvc(registerGlobalFilter: false)`.
+_If you don't want to use the defaults, set the properties on WebApiConfigurationSettings explicitly_
+
+    .WithMvc(new MvcConfigurationSettings { ... });
+
+## Configuration Settings
+
+The `MvcConfigurationSettings` class exposes properties which help define the behaviour of the extension.
+
+* RegisterGlobalMicroLiteSessionAttribute - indicates whether to register a `MicroLiteSessionAttribute` in the `GlobalFilters.Filters` is one is not already registered (defaults to true).
 
 The extension includes 2 controllers, `MicroLiteController` and `MicroLiteReadOnlyController` which define an `ISession` or `IReadOnlySession` property called `Session`. Since the base MVC controller class already defines a `Session` property, this has been redirected to a property called `HttpSession`.
 
