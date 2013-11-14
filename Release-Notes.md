@@ -1,19 +1,26 @@
+## 4.0.1
+Released: 14th November 2013
+
+* Updated copyright notices
+
+***
+
 ### 4.0.0
-Released 24th Aug 2013
+Released: 24th Aug 2013
 
 Built against MicroLite 4.0.0
 
 ***
 
 ### 3.1.1
-Released 22nd May 2013
+Released: 22nd May 2013
 
 * [#14 - Do not throw exception in OnActionExecuting if controller does not implement IHaveSession/IHaveReadOnlySession](https://github.com/TrevorPilley/MicroLite.Extensions.Mvc/issues/14)
 
 ***
 
 ### 3.1.0
-Released 21st May 2013
+Released: 21st May 2013
 
 * Built against MicroLite 3.1.1
 * [#12 - Simplify use of extension by registering action filter](https://github.com/TrevorPilley/MicroLite.Extensions.Mvc/issues/12)
@@ -85,7 +92,7 @@ Released: 1st July 2012
 Released: 27th June 2012
 
 **Changes**
-* Fixed issue #1 - MicroLiteSessionAttribute should use single sessionfactory if no connenction name supplied.
+* Fixed issue #1 - MicroLiteSessionAttribute should use single ISessionFactory if no connection name supplied.
 
 ***
 
