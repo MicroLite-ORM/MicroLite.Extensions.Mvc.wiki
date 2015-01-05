@@ -54,4 +54,6 @@ Call the `MicroLiteConfig` from the application start method in your Global.asax
         MicroLiteConfig.ConfigureConnection();
     }
 
-Check out the [Controllers](https://github.com/TrevorPilley/MicroLite.Extensions.Mvc/wiki/Controllers) page and the attribute pages for further information.
+Don't forget to read the [Controllers](https://github.com/TrevorPilley/MicroLite.Extensions.Mvc/wiki/Controllers) page and the attribute pages.
+
+Also, check out the [MVC](http://microliteorm.wordpress.com/tag/mvc/) tag on the MicroLite Blog.
