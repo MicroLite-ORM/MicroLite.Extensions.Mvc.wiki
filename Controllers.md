@@ -1,4 +1,4 @@
-The easiest way to get started is to inherit your controller from the `MicroLiteController`. This will give you a `Session` property which is an `ISession` (.NET 4.0 + MVC 4) or `IAsyncSession` (.NET 4.5 + MVC 5).
+The easiest way to get started is to inherit your controller from the `MicroLiteController`. This will give you a `Session` property which is an `IAsyncSession` (.NET 4.5 + MVC 5) or `ISession` (.NET 4.0 + MVC 4).
 
     public class CustomerController : MicroLiteController
     {
