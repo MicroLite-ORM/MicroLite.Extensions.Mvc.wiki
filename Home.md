@@ -8,9 +8,10 @@ Register the action filters for the behaviour you want in your `FilterConfig` in
 
     public static void RegisterGlobalFilters(GlobalFilterCollection filters)
     {
-        filters.Add(new ErrorHandlerAttribute()); // this is part of ASP.NET and usually already added
+        // this is part of ASP.NET and usually already added
+        filters.Add(new ErrorHandlerAttribute());
 
-        // Add the MicroLite filters in the following order (only add the ones you want)
+        // Add the MicroLite filters you want to use in the following order:
         filters.Add(new ValidateModelNotNullAttribute());
         filters.Add(new ValidateModelStateAttribute());
         filters.Add(new MicroLiteSessionAttribute("ConnectionName"));
