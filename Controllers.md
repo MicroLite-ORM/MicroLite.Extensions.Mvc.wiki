@@ -4,7 +4,7 @@ The easiest way to get started is to inherit your controller from the `MicroLite
     {
     }
 
-You can then use the Session to communicate with the database (note all example here assume you are using the [AutoManageTransactionAttribute](https://github.com/TrevorPilley/MicroLite.Extensions.Mvc/wiki/AutoManageTransactionAttribute))
+You can then use the Session to communicate with the database:
 
 ### .NET 4.5 + MVC 5 Examples
 
