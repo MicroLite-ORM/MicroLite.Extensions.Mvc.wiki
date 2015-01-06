@@ -1,4 +1,6 @@
-The easiest way to get started is to inherit your controller from the `MicroLiteController`. This will give you a `Session` property which is an `IAsyncSession` (.NET 4.5 + MVC 5) or `ISession` (.NET 4.0 + MVC 4).
+The easiest way to get started is to inherit your controller from the `MicroLiteController`.
+
+This will give you a `Session` property which is an `IAsyncSession` (.NET 4.5 + MVC 5) or `ISession` (.NET 4.0 + MVC 4).
 
 ```csharp
 public class CustomerController : MicroLiteController
@@ -8,7 +10,7 @@ public class CustomerController : MicroLiteController
 
 _(There is also a `MicroLiteReadOnlyController` if you only want access to an `IAsyncReadOnlySession`/`IReadOnlySession`)_.
 
-You can then use the Session to communicate with the database (the examples below assume all the attributes have been registered, hence the lack of null and model state checks):
+You can then use the Session to communicate with the database (_the example below is based upon all action filters being registered - hence the lack of null checks & model state validation code_):
 
 ### .NET 4.5 + MVC 5 Examples
 
