@@ -61,6 +61,10 @@ Call the `MicroLiteConfig` from the application start method in your Global.asax
         MicroLiteConfig.ConfigureConnection();
     }
 
-Don't forget to read the [Controllers](https://github.com/TrevorPilley/MicroLite.Extensions.Mvc/wiki/Controllers) page and the attribute pages.
+## Configure your Controllers
+
+The last thing to do is configure your controllers so that the extension can provide a session and manage the transaction for you.
+
+See the [Controllers](https://github.com/TrevorPilley/MicroLite.Extensions.Mvc/wiki/Controllers) page for further details.
 
 Also, check out the [MVC](http://microliteorm.wordpress.com/tag/mvc/) tag on the MicroLite Blog.
