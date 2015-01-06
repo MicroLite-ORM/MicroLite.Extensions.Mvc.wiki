@@ -8,7 +8,7 @@ public class CustomerController : MicroLiteController
 
 _(There is also a `MicroLiteReadOnlyController` if you only want access to an `IAsyncReadOnlySession`/`IReadOnlySession`)_.
 
-You can then use the Session to communicate with the database:
+You can then use the Session to communicate with the database (the examples below assume all the attributes have been registered, hence the lack of null and model state checks):
 
 ### .NET 4.5 + MVC 5 Examples
 
