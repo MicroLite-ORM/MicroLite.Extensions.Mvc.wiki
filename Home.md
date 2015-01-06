@@ -18,6 +18,13 @@ Register the action filters for the behaviour you want in your `FilterConfig` in
         filters.Add(new AutoManageTransactionAttribute());
     }
 
+See the following pages for further details about the attributes:
+
+* [ValidateModelNotNullAttribute](https://github.com/TrevorPilley/MicroLite.Extensions.Mvc/wiki/ValidateModelNotNullAttribute)
+* [ValidateModelStateAttribute](https://github.com/TrevorPilley/MicroLite.Extensions.Mvc/wiki/ValidateModelStateAttribute)
+* [MicroLiteSessionAttribute](https://github.com/TrevorPilley/MicroLite.Extensions.Mvc/wiki/MicroLiteSessionAttribute)
+* [AutoManageTransactionAttribute](https://github.com/TrevorPilley/MicroLite.Extensions.Mvc/wiki/AutoManageTransactionAttribute)
+
 Create a `MicroLiteConfig` class in your App_Start folder using the following template:
 
     public static class MicroLiteConfig
