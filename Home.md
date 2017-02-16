@@ -15,7 +15,6 @@ public static void RegisterGlobalFilters(GlobalFilterCollection filters)
     // Add the MicroLite filters you want to use in the following order:
     filters.Add(new ValidateModelNotNullAttribute());
     filters.Add(new ValidateModelStateAttribute());
-    filters.Add(new MicroLiteSessionAttribute("ConnectionName"));
     filters.Add(new AutoManageTransactionAttribute());
 }
 ```
@@ -24,52 +23,11 @@ See the following pages for further details about the attributes:
 
 * [ValidateModelNotNullAttribute](https://github.com/TrevorPilley/MicroLite.Extensions.Mvc/wiki/ValidateModelNotNullAttribute)
 * [ValidateModelStateAttribute](https://github.com/TrevorPilley/MicroLite.Extensions.Mvc/wiki/ValidateModelStateAttribute)
-* [MicroLiteSessionAttribute](https://github.com/TrevorPilley/MicroLite.Extensions.Mvc/wiki/MicroLiteSessionAttribute)
 * [AutoManageTransactionAttribute](https://github.com/TrevorPilley/MicroLite.Extensions.Mvc/wiki/AutoManageTransactionAttribute)
-
-Create a `MicroLiteConfig` class in your App_Start folder using the following template:
-
-```csharp
-public static class MicroLiteConfig
-{
-    public static void ConfigureConnection()
-    {
-        // Create session factories for any connections
-        Configure
-            .Fluently()
-            .For...Connection("ConnectionName")
-            .CreateSessionFactory();
-    }
-
-    public static void ConfigureExtensions()
-    {
-        // Load any MicroLite extensions
-        Configure
-            .Extensions() // if you are also using a logging extension, register it first
-            .WithMvc();
-    }
-}
-```
-
-Call the `MicroLiteConfig` from the application start method in your Global.asax:
-
-```csharp
-protected void Application_Start()
-{
-    // Register routes, bundles etc
-    FilterConfig.RegisterGlobalFilters(GlobalFilters.Filters);
-    RouteConfig.RegisterRoutes(RouteTable.Routes);
-    ...
-
-    // Always configure extensions before connections.
-    MicroLiteConfig.ConfigureExtensions();
-    MicroLiteConfig.ConfigureConnection();
-}
-```
 
 ## Configure your Controllers
 
-The last thing to do is configure your controllers so that the extension can provide a session and manage the transaction for you.
+Finally, configure your controllers so that the extension can optionally manage the transaction for you.
 
 See the [Controllers](https://github.com/TrevorPilley/MicroLite.Extensions.Mvc/wiki/Controllers) page for further details.
 
