@@ -1,6 +1,6 @@
 The easiest way to get started is to inherit your controller from the `MicroLiteController`.
 
-This will give you a `Session` property which is an `IAsyncSession`.
+This will give you a `Session` property which is an `ISession`.
 
 ```csharp
 public class CustomerController : MicroLiteController
@@ -8,7 +8,7 @@ public class CustomerController : MicroLiteController
 }
 ```
 
-_(There is also a `MicroLiteReadOnlyController` if you only want access to an `IAsyncReadOnlySession`)_.
+_(There is also a `MicroLiteReadOnlyController` if you only want access to an `IReadOnlySession`)_.
 
 You can then use the Session to communicate with the database (_the example below is based upon all action filters being registered - hence the lack of null checks & model state validation code_):
 
